@@ -22366,7 +22366,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Toy Label Review: Compare Age Guidance Before a New Activity (Nov 2026)",
-    "seoTitle": "Toy Label Review: Compare Age Guidance Before a New",
+    "seoTitle": "November Toy Label Review: Check Age Guidance",
     "slug": "toy-label-review-compare-age-guidance-before-a-new-activity-nov-2026",
     "publishDate": "2026-11-26",
     "publishAt": "2026-11-26T09:00:00-05:00",
@@ -23000,7 +23000,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Toy Label Review: Compare Age Guidance Before a New Activity (2026-11-30)",
-    "seoTitle": "Toy Label Review: Compare Age Guidance Before a New",
+    "seoTitle": "Nov 30 Toy Label Check Before a New Activity",
     "slug": "toy-label-review-compare-age-guidance-before-a-new-activity-2026-11-30",
     "publishDate": "2026-11-30",
     "publishAt": "2026-11-30T09:00:00-05:00",
@@ -23317,7 +23317,7 @@ export const approvedResourceArticles: ResourceArticle[] = [
   },
   {
     "title": "Toy Label Review: Compare Age Guidance Before a New Activity (2026-12-01)",
-    "seoTitle": "Toy Label Review: Compare Age Guidance Before a New",
+    "seoTitle": "Dec 1 Toy Age Label and Activity Fit Review",
     "slug": "toy-label-review-compare-age-guidance-before-a-new-activity-2026-12-01",
     "publishDate": "2026-12-01",
     "publishAt": "2026-12-01T09:00:00-05:00",
