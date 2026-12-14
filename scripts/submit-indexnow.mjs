@@ -1,7 +1,18 @@
 const siteUrl = "https://saferkids.com";
-const key = "7a1c9e03d84f42b6a15d9c0f2e63b874";
+
+function getIndexNowKey() {
+  const key = process.env.INDEXNOW_KEY?.trim();
+  if (!key) {
+    throw new Error("INDEXNOW_KEY is required to submit URLs to IndexNow");
+  }
+  if (!/^[A-Za-z0-9-]{8,128}$/.test(key)) {
+    throw new Error("INDEXNOW_KEY must be 8-128 letters, numbers, or hyphens");
+  }
+  return key;
+}
 
 async function main() {
+  const key = getIndexNowKey();
   const sitemapUrl = `${siteUrl}/sitemap.xml`;
   const sitemap = await fetch(sitemapUrl).then((response) => {
     if (!response.ok) throw new Error(`Could not fetch ${sitemapUrl}: ${response.status}`);
