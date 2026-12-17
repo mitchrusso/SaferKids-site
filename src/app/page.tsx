@@ -71,7 +71,7 @@ export default function Home() {
             <span className="text-lg font-black tracking-tight">Safer Kids</span>
           </a>
           <nav className="hidden items-center gap-6 text-sm font-bold text-[#53666a] lg:flex" aria-label="Primary navigation">
-            {navItems.map((item) => <a key={item.href} href={item.href} className="hover:text-[#1f7b68]">{item.label}</a>)}
+            {navItems.map((item) => <Link key={item.href} href={item.href} className="hover:text-[#1f7b68]">{item.label}</Link>)}
           </nav>
           <a href="#reviews" className="hidden min-h-11 items-center gap-2 rounded-md bg-[#172427] px-4 py-2 text-sm font-black text-white hover:bg-[#2d3e42] sm:inline-flex">
             <ShoppingBag className="h-4 w-4" aria-hidden /> Shop Safety Picks
@@ -82,7 +82,7 @@ export default function Home() {
             </summary>
             <div id="mobile-navigation" className="fixed left-0 right-0 top-[65px] border-t border-[#d7e4df] bg-[#f5f8f7] px-5 py-4 shadow-lg lg:hidden">
               <nav className="grid gap-2 text-base font-black" aria-label="Mobile navigation">
-                {navItems.map((item) => <a key={item.href} href={item.href} className="rounded-md border border-[#d7e4df] bg-white px-4 py-3">{item.label}</a>)}
+                {navItems.map((item) => <Link key={item.href} href={item.href} className="rounded-md border border-[#d7e4df] bg-white px-4 py-3">{item.label}</Link>)}
               </nav>
             </div>
           </details>
