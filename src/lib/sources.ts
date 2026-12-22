@@ -1,4 +1,7 @@
 export const articleSources = [
+  {"id": "editorial-a06e11188b801e", "title": "Recalls.gov", "organization": "www.recalls.gov", "url": "https://www.recalls.gov/"},
+  {"id": "editorial-31550f2341c369", "title": "ASTM F963 toy safety standard", "organization": "www.astm.org", "url": "https://www.astm.org/f0963-17.html"},
+  {"id": "editorial-fa10d8ddeb26b1", "title": "CPSC water beads safety center", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Water-Beads"},
   {"id": "editorial-2cabcde95061a5", "title": "HealthyChildren product-safety guidance", "organization": "www.healthychildren.org", "url": "https://www.healthychildren.org/English/safety-prevention/at-home/Pages/default.aspx"},
   {"id": "editorial-cbba26af1c5785", "title": "CPSC toy-safety guidance", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Guides/Toys"},
   {"id": "editorial-3194de4412b004", "title": "Anchor It campaign", "organization": "www.anchorit.gov", "url": "https://www.anchorit.gov/"},

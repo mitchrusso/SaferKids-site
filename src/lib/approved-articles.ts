@@ -23631,5 +23631,232 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-2cabcde95061a5"
     ],
     "takeaway": "A durable toy label review: compare age guidance before a new activity (2026-12-01) workflow makes uncertainty visible. It gives the person doing the work a sequence, a stopping rule, and a record that can be reviewed later. A child-product check is most useful when it combines the label, the child’s current abilities, the condition of the item, and active supervision."
+  },
+  {
+    "title": "Water Bead Safety: Why Expanding Toys Are a Swallowing Risk",
+    "seoTitle": "Water Bead Safety: Expanding Toy Swallowing Risk",
+    "slug": "water-bead-safety-expanding-toys",
+    "publishDate": "2026-12-22",
+    "publishAt": "2026-12-22T09:00:00-05:00",
+    "category": "Toy Safety",
+    "image": "/images/water-bead-safety-expanding-toys-original.svg",
+    "imageAlt": "Diagram showing small dry water beads swelling into large gel beads next to a coin for scale and a blocked-tube warning.",
+    "excerpt": "Water beads expand many times their size in liquid, so a swallowed bead can block a child's bowel. Learn age screening, storage, and emergency steps.",
+    "keywords": [
+      "water bead safety"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "A water bead is a tiny piece of superabsorbent polymer that grows many times its original size when it touches water. The same property that makes the beads fun in a sensory bin is exactly what makes them dangerous when a child puts one in the mouth. This guide explains the hazard in plain terms, shows how to screen toys and crafts by age, and gives a specific plan for storage, cleanup, and what to do the moment a bead disappears.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: decide before the beads are open",
+        "body": [
+          {
+            "text": "Read this short map first, then work the sections below. The single most useful decision is whether water beads belong in your home at all while a child under five, or any child who still mouths objects, is present.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What a water bead actually is, and why size is the point",
+        "body": [
+          {
+            "text": "Water beads — also sold as gel beads, sensory beads, or \"Orbeez\"-style refill packs — are made from superabsorbent polymers. In the packaging they are often smaller than a pea, which is why they look harmless in a bag. Once hydrated, they can swell dramatically; the U.S. Consumer Product Safety Commission has warned that ingested beads can expand inside the body and cause serious injury CPSC water beads warning.",
+            "sourceIds": [
+              "editorial-fa10d8ddeb26b1"
+            ]
+          },
+          {
+            "text": "That expansion is the whole hazard. A dry bead is small enough to swallow without anyone noticing. Inside a moist environment such as the digestive tract it keeps absorbing fluid, grows, and can block the bowel. Because the beads are soft and the child may feel fine at first, an ingested bead can hide for days before symptoms appear.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why swallowed beads cause harm out of proportion to their size",
+        "body": [
+          {
+            "text": "A swallowed water bead does not pass like a marble. It keeps expanding where it sits. Pediatric guidance collected by the American Academy of Pediatrics through HealthyChildren.org describes how small superabsorbent objects can cause abdominal pain, vomiting, and obstruction that may require surgery HealthyChildren safety guidance. The pattern pediatric teams watch for is a child who was well, then stops eating, starts vomiting, or develops a swollen, tender belly.",
+            "sourceIds": [
+              "editorial-2fb2c0c5728606"
+            ]
+          },
+          {
+            "text": "Two details make these beads harder to manage than typical small parts:",
+            "sourceIds": []
+          },
+          {
+            "text": "- They are effectively invisible. A hydrated bead can be clear, and a dry bead can look like a crumb. Neither shows up clearly on a plain home search of the floor. - \"One bead\" is not reassuring. Even a single bead can expand enough to cause a blockage in a small child, so a missing bead is a medical question, not a housekeeping one.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Age screening: which children should never be near them",
+        "body": [
+          {
+            "text": "The clearest rule is the safest one: water beads are not a toy for children under five, and they are not a craft material for any child who still puts non-food items in their mouth. Toy age labels reflect this. Under the small-parts rule enforced for toys sold in the United States, products intended for children under three must not present a choking hazard, and manufacturers test and label accordingly. The ASTM F963 toy-safety standard is the reference many manufacturers use for that testing ASTM F963 toy safety standard.",
+            "sourceIds": [
+              "editorial-31550f2341c369"
+            ]
+          },
+          {
+            "text": "Because water beads can be sold as decor, plant filler, stress balls, or \"growing\" science kits rather than as toys, they often carry no toy age warning at all. Treat any unlabeled gel bead as an ingestion hazard regardless of where it was sold. Before you decide, answer three questions honestly:",
+            "sourceIds": []
+          },
+          {
+            "text": "- Is there any child in the home, or a regular visitor, under five? - Does any older child still mouth objects, chew on sleeves, or put things in their nose or ears? - Is there a pet that might eat a dropped bead?",
+            "sourceIds": []
+          },
+          {
+            "text": "If you answered yes to any of these, the safest choice is to not keep loose water beads in the home.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Storage and cleanup rules that actually reduce risk",
+        "body": [
+          {
+            "text": "If beads are already in the house, the goal is to make them countable and contained so a missing bead is obvious.",
+            "sourceIds": []
+          },
+          {
+            "text": "- Keep the dry supply sealed in a labeled container with a tight lid, stored high and away from food, medicine, and pet areas. - Use one tray or bin with a rim, on a tarp or towel, so stray beads stay in one zone. - Count the dry beads before play and count the hydrated beads after. If you cannot account for every bead, treat it as a possible ingestion until you have searched completely. - Never let beads near a sink, toilet, bathtub, or pet water bowl; that is where they are most likely to be swallowed or to disappear into plumbing. - Clean up with a hard-edged floor sweep rather than a damp cloth, which can push a clear bead out of sight.",
+            "sourceIds": []
+          },
+          {
+            "text": "A short audit takes about twenty minutes and does more than any single purchase: gather every gel-bead product in the home onto one table, photograph the supplies, note where each is stored, and decide which ones will leave the house.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What to do the moment a bead is swallowed",
+        "body": [
+          {
+            "text": "Do not wait for symptoms. Call your local poison control center or go to emergency care and say clearly that a child swallowed a water bead, how many are unaccounted for, and when it happened. Emergency teams need that detail because the standard response to a swallowed water bead is different from the response to a smooth object.",
+            "sourceIds": []
+          },
+          {
+            "text": "Keep the packaging so the medical team can see the product and expansion rating. Do not try to make the child vomit, and do not give extra fluids hoping to \"flush it through\" — a bead absorbs fluid and swells. If the child is older and you are unsure whether a bead was actually swallowed, still call; a clear timeline helps the clinician decide whether imaging or observation is needed.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What to do for a bead in the ear or nose",
+        "body": [
+          {
+            "text": "A bead in a body cavity keeps absorbing moisture and can swell against the tissue. Do not try to remove it with tweezers, cotton swabs, or a flush of water, because swelling can make it harder to remove and can damage tissue. Keep the child calm and upright, avoid letting them blow their nose hard, and get same-day medical care. Tell the clinician it was a superabsorbent bead so they choose the right removal method.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A 20-minute water-bead home audit",
+        "body": [
+          {
+            "text": "Turn the guidance above into one pass through the house. Work room by room and record what you find so the decision is not based on memory.",
+            "sourceIds": []
+          },
+          {
+            "text": "1. Locate every gel bead, refill pack, vase filler, and growing toy. Photograph each product and its label. 2. For each one, decide: keep sealed and gated away from children, or remove from the home. 3. Count your dry supply and write the number on the container lid. 4. Set one containment rule: beads are used only on a tray, with an adult present, in one room. 5. Confirm the poison control number is saved in a phone everyone can reach.",
+            "sourceIds": []
+          },
+          {
+            "text": "The purpose of the audit is not to finish a checklist. It is to reach a defensible decision about whether these beads belong in your home, with the escalation path already understood.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "If you are choosing between beads and a safer sensory material",
+        "body": [
+          {
+            "text": "For most families with a young child, the safer swap is a large, non-expanding sensory material that cannot lodge and grow: dry rice or beans in a closed bin, a sand or water table with adult supervision, or a textured toy rated for the child's age. These are not risk-free either — small dried beans and rice are still choking hazards — but they do not expand inside the body, which removes the specific and hard-to-manage failure mode of water beads.",
+            "sourceIds": []
+          },
+          {
+            "text": "Educational disclaimer: this article is general safety information, not medical advice. For any suspected ingestion or insertion, contact your local poison control center or emergency services. For product-specific concerns, check current manufacturer instructions and the U.S. Consumer Product Safety Commission recall database at CPSC recalls and Recalls.gov.",
+            "sourceIds": [
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- CPSC water beads safety center - CPSC recalls database - HealthyChildren.org safety and prevention guidance - ASTM F963 toy safety standard - Recalls.gov",
+            "sourceIds": [
+              "editorial-fa10d8ddeb26b1",
+              "editorial-01bc305d67e1be",
+              "editorial-2fb2c0c5728606",
+              "editorial-31550f2341c369",
+              "editorial-a06e11188b801e"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: decide before the beads are open",
+      "columns": [
+        "Situation",
+        "What you are managing",
+        "Safer first move",
+        "Stop and seek care when"
+      ],
+      "rows": [
+        [
+          "Water beads in a home with a toddler",
+          "Swallowing and ingestion risk",
+          "Keep beads out of reach and count them before and after use",
+          "Any missing bead, vomiting, or refusal to eat"
+        ],
+        [
+          "Sensory bin for an older child",
+          "Small-part and choking risk",
+          "Use a large tray, a tarp, and an adult present the whole time",
+          "A bead reaches a mouth, ear, or nose"
+        ],
+        [
+          "Beads used as vase filler or decor",
+          "Hidden access in plain sight",
+          "Store sealed and up high, away from play areas",
+          "A bead is unaccounted for after cleanup"
+        ],
+        [
+          "A bead is swallowed",
+          "Potential bowel obstruction",
+          "Go to emergency care and say a water bead was swallowed",
+          "Immediately — do not wait for symptoms"
+        ],
+        [
+          "A bead in the ear or nose",
+          "Swelling inside a body cavity",
+          "Do not dig or flush; get medical care",
+          "Same day, urgently"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-fa10d8ddeb26b1",
+      "editorial-2fb2c0c5728606",
+      "editorial-31550f2341c369",
+      "editorial-01bc305d67e1be",
+      "editorial-a06e11188b801e"
+    ],
+    "takeaway": "A water bead is a tiny piece of superabsorbent polymer that grows many times its original size when it touches water. The same property that makes the beads fun in a sensory bin is exactly what makes them dangerous when a child puts one in the mouth. This guide explains the hazard in plain terms, shows how to screen toys and crafts by age, and gives a specific plan for storage, cleanup, and what to do the moment a bead disappears."
   }
 ];
