@@ -1,4 +1,7 @@
 export const articleSources = [
+  {"id": "editorial-339327d0ae1a27", "title": "CPSC trampoline safety", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Trampolines"},
+  {"id": "editorial-71317de29b9ed4", "title": "CPSC", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/"},
+  {"id": "editorial-d9c54b7d17dd87", "title": "CPSC button and coin battery safety", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Batteries"},
   {"id": "editorial-a06e11188b801e", "title": "Recalls.gov", "organization": "www.recalls.gov", "url": "https://www.recalls.gov/"},
   {"id": "editorial-31550f2341c369", "title": "ASTM F963 toy safety standard", "organization": "www.astm.org", "url": "https://www.astm.org/f0963-17.html"},
   {"id": "editorial-fa10d8ddeb26b1", "title": "CPSC water beads safety center", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Water-Beads"},

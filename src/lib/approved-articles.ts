@@ -23858,5 +23858,401 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-a06e11188b801e"
     ],
     "takeaway": "A water bead is a tiny piece of superabsorbent polymer that grows many times its original size when it touches water. The same property that makes the beads fun in a sensory bin is exactly what makes them dangerous when a child puts one in the mouth. This guide explains the hazard in plain terms, shows how to screen toys and crafts by age, and gives a specific plan for storage, cleanup, and what to do the moment a bead disappears."
+  },
+  {
+    "title": "Button Battery Safety: Why Swallowed Coin Cells Are an Emergency",
+    "seoTitle": "Button Battery Safety: Swallowed Coin Cell Emergency",
+    "slug": "button-battery-safety-coin-cell-emergency",
+    "publishDate": "2026-12-23",
+    "publishAt": "2026-12-23T09:00:00-05:00",
+    "category": "Toy Safety",
+    "image": "/images/button-battery-safety-coin-cell-emergency-original.svg",
+    "imageAlt": "Timeline showing a swallowed button battery contacting tissue and beginning a burn within about two hours, beside bars marking the two-hour care window.",
+    "excerpt": "A swallowed button battery can burn tissue within about two hours. Learn which devices hide coin cells, how to secure them, and what to do first.",
+    "keywords": [
+      "button battery safety"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "A button battery looks like a smooth silver coin, which is exactly why it is one of the most dangerous small objects in a home. Unlike a coin, a button battery carries a small electrical charge; when it sits against moist tissue in the throat or stomach, that charge drives a chemical reaction that can burn a hole through tissue in roughly two hours. This guide explains which devices hide these cells, how to lock them down, and the specific steps to take the moment a child swallows one or pushes one into the nose or ear.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: the first decision is about time",
+        "body": [
+          {
+            "text": "The single most important fact is that this is a time-critical emergency, not a wait-and-see situation. Read the map, then work through the sections below.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why a coin cell is different from any other small object",
+        "body": [
+          {
+            "text": "A swallowed coin, marble, or button usually passes if it reaches the stomach, and the standard advice is often watchful waiting. A button battery does not behave that way. Two features combine to make it uniquely hazardous: it is a battery, so it generates a small current, and it is a coin, so it can lodge flat against tissue in the narrow parts of the airway and esophagus. In a moist environment the battery creates hydroxide at its negative edge, and that hydroxide is what burns. The American Academy of Pediatrics and the U.S. Consumer Product Safety Commission both describe the injury as a caustic burn that can begin before any symptom appears CPSC button battery safety center.",
+            "sourceIds": [
+              "editorial-d9c54b7d17dd87"
+            ]
+          },
+          {
+            "text": "The practical consequence is that symptoms are a poor guide. A child can be playful and symptom-free while damage is underway, so caregivers should not let a calm child change the decision. The rule is the same whether the child is coughing or smiling: treat a suspected button battery ingestion as a medical emergency.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Which household devices hide a button battery",
+        "body": [
+          {
+            "text": "Button batteries are rarely where parents look first. They power small, quiet things that live on shelves and in drawers.",
+            "sourceIds": []
+          },
+          {
+            "text": "- Car key fobs and keyless entry remotes, often sitting on a counter or in a bag. - Greeting cards, musical books, and light-up toys that have a small removable battery tab. - Hearing aids, which are tiny and often carried loose. - Bathroom and kitchen scales, thermometers, and some remote controls. - Flameless candles, small LED lights, and novelty items. - Watches, calculators, and small fitness trackers.",
+            "sourceIds": []
+          },
+          {
+            "text": "Because these items are not labeled as toys, they often carry no age warning at all. That silence is the reason this hazard keeps appearing in recall data: when you search the CPSC recalls database and Recalls.gov, you will find recurring battery-access problems rather than a single product.",
+            "sourceIds": [
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How to secure and replace a button battery",
+        "body": [
+          {
+            "text": "A device is only as safe as its battery compartment. Prefer a compartment that needs a screwdriver to open, then treat the loose spare cells as the sharper hazard.",
+            "sourceIds": []
+          },
+          {
+            "text": "1. Sort every battery-powered item into three piles: screw-locked compartment, tool-free compartment that only an adult can open, and a compartment a child could open. The third pile needs a different home or a repaired closure. 2. Keep a small screwdriver with the tool kit, not on the counter, so an adult can open the compartment without leaving a child alone with it. 3. Store loose button batteries in the original child-resistant packaging, or in a locked box, high and away from the kitchen, bathroom, and bedside. 4. When a battery is dead, tape both flat sides with clear tape before disposal, so a saved dead cell cannot be mistaken for a fresh one by a child who finds it. 5. Recheck compartment closures after every battery change, and never tape a compartment shut as a substitute for a working screw.",
+            "sourceIds": []
+          },
+          {
+            "text": "For caregivers who want a printable routine, the site's toy inspection checklist and choking-hazard overview pair well with this battery-specific step.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "What to do the moment a battery is swallowed",
+        "body": [
+          {
+            "text": "Do not wait for symptoms, and do not try home remedies. Go to the nearest emergency department and tell the staff clearly that a child swallowed or may have swallowed a button battery, the approximate size if you know it, and when it happened. The clinician needs that detail because the clock matters more than the appearance of the child.",
+            "sourceIds": []
+          },
+          {
+            "text": "A few specifics reduce harm while you travel:",
+            "sourceIds": []
+          },
+          {
+            "text": "- Do not make the child vomit. Vomiting does not reliably remove the battery and can cause more injury. - Do not give food, drink, or milk to try to push the battery through. Those measures do not help and can delay care. - If the child can talk and breathe normally, keep them calm and upright. - Bring the packaging or the device if you can, so the team can see the exact cell. - Call your local poison control center on the way if you need guidance about the nearest appropriate facility.",
+            "sourceIds": []
+          },
+          {
+            "text": "If the battery is in the nose or ear, do not use tweezers, cotton swabs, or a flush of water. Swelling can trap the cell and make removal harder. Keep the child still and get same-day medical care, and tell the clinician it is a battery.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A 20-minute button-battery home audit",
+        "body": [
+          {
+            "text": "Turn this into one pass through the house so the decision is not based on memory. Work room by room.",
+            "sourceIds": []
+          },
+          {
+            "text": "1. Gather every button-battery device onto one table and photograph each one with its label. 2. Open each compartment and note whether it needs a screwdriver. Mark the tool-free ones. 3. Count your spare button batteries and record the number on the storage box. 4. Identify one locked, high storage spot and move every loose cell there. 5. Save the local poison control number in the phones that a caregiver might carry. 6. Decide whether any device is worth keeping if its compartment cannot be secured.",
+            "sourceIds": []
+          },
+          {
+            "text": "The purpose of the audit is not to finish a list. It is to reach a defensible decision about which devices stay in a home with a young child, with the escalation path already understood and saved.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "If you are choosing gifts or devices",
+        "body": [
+          {
+            "text": "When you buy for a family with a toddler, the battery closure is a selection criterion, not an afterthought. Choose items that need a tool to open, avoid novelty items with a coin cell a child can pop out, and check the product against current recalls before wrapping it. The site's gift safety checklist walks through that screening step by step.",
+            "sourceIds": []
+          },
+          {
+            "text": "Educational disclaimer: this article is general safety information, not medical advice. Button battery injuries are time-critical. For any suspected ingestion or insertion, contact your local poison control center and get emergency medical care immediately. For product-specific concerns, check current manufacturer instructions and the CPSC recall database.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- CPSC button and coin battery safety - CPSC recalls database - Recalls.gov - HealthyChildren.org safety and prevention guidance",
+            "sourceIds": [
+              "editorial-d9c54b7d17dd87",
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e",
+              "editorial-2fb2c0c5728606"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: the first decision is about time",
+      "columns": [
+        "Situation",
+        "What is happening",
+        "Safest first move",
+        "Escalate immediately when"
+      ],
+      "rows": [
+        [
+          "Child swallowed a button battery",
+          "A chemical burn may already be starting",
+          "Go to the nearest emergency department now",
+          "Always, even if the child seems fine"
+        ],
+        [
+          "Battery is in the nose or ear",
+          "Tissue damage and swelling",
+          "Do not dig or flush; go to urgent or emergency care",
+          "Same day, without delay"
+        ],
+        [
+          "Battery is loose in the room",
+          "Unknown time of ingestion",
+          "Assume it was swallowed and seek care",
+          "Immediately if the count does not match"
+        ],
+        [
+          "Device has a screw-locked battery door",
+          "The cell is still reachable with tools",
+          "Keep replacement cells locked away too",
+          "Any time the door is left open"
+        ],
+        [
+          "Older child with mild stomach ache",
+          "Could be an unrecognized ingestion",
+          "Do not give food or drink to push it down",
+          "Any suspicion, especially with drooling or pain"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-d9c54b7d17dd87",
+      "editorial-01bc305d67e1be",
+      "editorial-a06e11188b801e",
+      "editorial-2fb2c0c5728606"
+    ],
+    "takeaway": "A button battery looks like a smooth silver coin, which is exactly why it is one of the most dangerous small objects in a home. Unlike a coin, a button battery carries a small electrical charge; when it sits against moist tissue in the throat or stomach, that charge drives a chemical reaction that can burn a hole through tissue in roughly two hours. This guide explains which devices hide these cells, how to lock them down, and the specific steps to take the moment a child swallows one or pushes one into the nose or ear."
+  },
+  {
+    "title": "Trampoline Safety: Netting, Anchoring, and Age Limits",
+    "seoTitle": "Trampoline Safety: Netting, Anchoring, Ages",
+    "slug": "trampoline-safety-netting-anchoring-age-limits",
+    "publishDate": "2026-12-23",
+    "publishAt": "2026-12-23T09:00:00-05:00",
+    "category": "Toy Safety",
+    "image": "/images/trampoline-safety-netting-anchoring-age-limits-original.svg",
+    "imageAlt": "Diagram of trampoline safety checks: one jumper at a time, age limits, anchored frame, and an inspected enclosure net.",
+    "excerpt": "Most trampoline injuries happen with more than one jumper, or on an unanchored, netless mat. Learn the setup and supervision rules that reduce the risk.",
+    "keywords": [
+      "trampoline safety"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "A trampoline can be a wonderful way for children to move, and it is also one of the most common sources of childhood injuries in the backyard. Most of those injuries are preventable, and they cluster around a few causes: more than one person jumping at once, an unanchored frame that tips in wind, a missing or worn enclosure net, and children who are too young for the mat. This guide covers the setup, supervision, and age rules that reduce the risk, without promising that any trampoline is risk-free.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: the rules that prevent most injuries",
+        "body": [
+          {
+            "text": "Read this map first, then work the sections below.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why trampolines cause so many injuries",
+        "body": [
+          {
+            "text": "The injury pattern is well known. A large share of trampoline injuries happen when more than one person is on the mat, because jumpers collide or land on each other, and a smaller jumper is especially vulnerable to a larger one. Falls happen at the springs and frame, at the edges, and off the trampoline entirely when a child goes over the enclosure. The CPSC has repeatedly warned about these patterns and about the age guidance that many families ignore.",
+            "sourceIds": [
+              "editorial-71317de29b9ed4"
+            ]
+          },
+          {
+            "text": "The physical reason is simple: a trampoline stores and returns energy, so a fall from the mat, or a collision between jumpers, can hit a child with more force than a fall from the same height to the ground. That is why the setup and the supervision rules are not optional details; they are the difference between a controlled bounce and an injury.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Age limits, and why they are not negotiable",
+        "body": [
+          {
+            "text": "Most manufacturers set a minimum age for using a trampoline, and pediatric guidance also cautions against young children using full-size trampolines at all. A small child on a large mat is at risk of being hurt by an older or heavier jumper and of landing badly on the mat or the frame. Before you buy or allow use, check the maker's age and weight guidance and follow it. If a child is below the maker's minimum, a full-size trampoline is not the right activity for them.",
+            "sourceIds": []
+          },
+          {
+            "text": "Supervision does not replace the age rule. A watching adult cannot prevent a mid-air collision between mismatched jumpers, which is why the limit exists in the first place.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Anchoring and placement",
+        "body": [
+          {
+            "text": "An unanchored trampoline can move or flip in a strong wind, and a moving frame is a serious hazard. Anchor the frame following the maker's instructions, using the hardware provided or an approved anchor kit. Then place the trampoline with clear space all around, away from walls, fences, play structures, and hard surfaces, because a child can be thrown or fall off the edge.",
+            "sourceIds": []
+          },
+          {
+            "text": "Check the ground is level and free of objects under and around the mat. Keep the trampoline away from overhead wires, tree limbs, and anything a jumping child could strike. A soft landing surface around the perimeter, such as grass, adds a measure of protection if a fall happens.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Netting and pad maintenance",
+        "body": [
+          {
+            "text": "The enclosure net and the spring pad are the parts most likely to be missing or worn, and they are the parts that prevent the most common falls. Inspect them regularly. Look for tears, stretched openings, a sagging top ring, and a net that no longer attaches to the frame. Replace damaged parts with the maker's replacement parts, because a net with gaps or a pad that has rotted offers false protection.",
+            "sourceIds": []
+          },
+          {
+            "text": "Do not let children climb on the net or the frame, and do not attach toys, ropes, or balls to the net, which invite climbing and entanglement. Confirm the enclosure meets the maker's design and is installed as intended, with no gap a child could slip through.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Supervision rules that actually hold",
+        "body": [
+          {
+            "text": "Written rules that no one follows do not reduce risk. Make the rules few and visible. One jumper at a time. No flips or tricks without proper training and the maker's permission. No jumping off or onto the trampoline. Empty pockets and remove jewelry, and never jump with anything in the mouth. Keep an adult present for younger children, and close access when the rules are being ignored.",
+            "sourceIds": []
+          },
+          {
+            "text": "Review the rules with visiting children, because guests are often unfamiliar with the trampoline and its limits. A short reminder before play does more than a sign no one reads.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "A 15-minute trampoline safety check",
+        "body": [
+          {
+            "text": "Run this before the season and after any storm.",
+            "sourceIds": []
+          },
+          {
+            "text": "1. Shake each anchor point and confirm the frame is secure. 2. Inspect the enclosure net for tears, gaps, and a sagging top. 3. Check the spring pad for rot, and confirm springs are covered. 4. Clear the perimeter of hard objects, and confirm overhead clearance. 5. Set and post the rules, and confirm the age guidance for your mat.",
+            "sourceIds": []
+          },
+          {
+            "text": "Educational disclaimer: this article is general safety information, not medical advice. Trampolines carry a real risk of injury even when used correctly. Follow the manufacturer's assembly, age, and maintenance instructions, and check current product recalls at CPSC recalls and Recalls.gov. For any injury, seek qualified medical care.",
+            "sourceIds": [
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Choosing a trampoline, and when to skip one",
+        "body": [
+          {
+            "text": "If you are buying, the safest choice for a family with a young child may be no full-size trampoline at all, since pediatric guidance cautions against young children using them and the injury pattern is well documented. If you do buy, look for a model with a secure enclosure net and a spring pad included, not sold separately, and confirm it has been tested to the relevant toy or sports-equipment standard. Check the maker's age, weight, and number-of-jumper limits, and read the assembly instructions before the box is open, because a trampoline assembled without the enclosure or pad is missing the parts that prevent falls.",
+            "sourceIds": []
+          },
+          {
+            "text": "For families who already have one, the decision is about use, not ownership. Keep the enclosure on, keep one jumper at a time, anchor the frame, and set the age limits. If the enclosure cannot be maintained, take the mat out of service rather than leaving a bare frame that invites the exact falls the net is meant to prevent. A trampoline is only as safe as the rules and maintenance around it, and a worn net is worse than no net because it gives a false sense of protection.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- CPSC trampoline safety - CPSC recalls database - Recalls.gov - HealthyChildren.org safety and prevention guidance",
+            "sourceIds": [
+              "editorial-339327d0ae1a27",
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e",
+              "editorial-2fb2c0c5728606"
+            ]
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: the rules that prevent most injuries",
+      "columns": [
+        "Situation",
+        "The risk",
+        "Safer move",
+        "Stop and reassess when"
+      ],
+      "rows": [
+        [
+          "Two or more jumpers",
+          "Collisions and falls",
+          "One jumper at a time",
+          "Anyone keeps doubling up"
+        ],
+        [
+          "Young child on a big mat",
+          "Falls and fractures",
+          "Age-appropriate limits and supervision",
+          "A child is below the maker's age"
+        ],
+        [
+          "High wind forecast",
+          "Frame tips or flips",
+          "Anchor per the maker's instructions",
+          "The anchor is loose or missing"
+        ],
+        [
+          "Worn enclosure net",
+          "Fall to the ground or frame",
+          "Inspect and replace the net",
+          "The net has tears or gap openings"
+        ],
+        [
+          "Mat near hard surfaces",
+          "Impact injuries",
+          "Keep clear space around the frame",
+          "The mat is against a wall or fence"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-71317de29b9ed4",
+      "editorial-01bc305d67e1be",
+      "editorial-a06e11188b801e",
+      "editorial-339327d0ae1a27",
+      "editorial-2fb2c0c5728606"
+    ],
+    "takeaway": "A trampoline can be a wonderful way for children to move, and it is also one of the most common sources of childhood injuries in the backyard. Most of those injuries are preventable, and they cluster around a few causes: more than one person jumping at once, an unanchored frame that tips in wind, a missing or worn enclosure net, and children who are too young for the mat. This guide covers the setup, supervision, and age rules that reduce the risk, without promising that any trampoline is risk-free."
   }
 ];
