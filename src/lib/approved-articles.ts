@@ -24254,5 +24254,366 @@ export const approvedResourceArticles: ResourceArticle[] = [
       "editorial-2fb2c0c5728606"
     ],
     "takeaway": "A trampoline can be a wonderful way for children to move, and it is also one of the most common sources of childhood injuries in the backyard. Most of those injuries are preventable, and they cluster around a few causes: more than one person jumping at once, an unanchored frame that tips in wind, a missing or worn enclosure net, and children who are too young for the mat. This guide covers the setup, supervision, and age rules that reduce the risk, without promising that any trampoline is risk-free."
+  },
+  {
+    "title": "Water Safety: Layered Supervision for Pools and Baths",
+    "seoTitle": "Water Safety: Layered Supervision for Pools and Baths",
+    "slug": "pool-and-bath-water-supervision-layers",
+    "publishDate": "2026-12-24",
+    "publishAt": "2026-12-24T09:00:00-05:00",
+    "category": "Toy Safety",
+    "image": "/images/pool-and-bath-water-supervision-layers-original.svg",
+    "imageAlt": "Diagram of five water-safety layers, from constant supervision and barriers to alarms, skills, and a practiced rescue response.",
+    "excerpt": "Drowning is fast and quiet. This guide shows how constant supervision, barriers, alarms, and a practiced response work together for pools, baths, and buckets.",
+    "keywords": [
+      "water safety supervision"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Drowning is among the leading causes of injury death for young children, and it rarely looks like the splashing scene people picture. A child can slip under the surface in seconds and without a sound, which is why the reliable answer is not a single gadget but several layers that each buy time. This guide explains the layers, where each one belongs, and how to run a short home check so the protection does not depend on memory.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: the layers of protection",
+        "body": [
+          {
+            "text": "No single layer is enough on its own. Read the table, then work the sections that matter for your home.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why layers beat a single device",
+        "body": [
+          {
+            "text": "Each layer fails at something, and the point of layering is that the layers do not fail at the same time. A gate can be left open; supervision can lapse for the length of a phone call; a float can drift out of reach. When the layers overlap, the window in which all of them fail together shrinks to almost nothing. This is the same logic the U.S. Consumer Product Safety Commission applies when it recommends multiple barriers rather than any single device, and it is why the American Academy of Pediatrics frames supervision as the base layer rather than the whole plan.",
+            "sourceIds": [
+              "editorial-71317de29b9ed4",
+              "editorial-2fb2c0c5728606"
+            ]
+          },
+          {
+            "text": "The trap is treating one strong layer as a substitute for the others. A child who has had swim lessons is still a child, and a fence with a self-closing latch is still a fence that can be propped. Layers are meant to cover each other's bad days.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Adult supervision: the eyes-on layer",
+        "body": [
+          {
+            "text": "Supervision means one adult whose only job, right now, is watching the water. It does not mean being nearby, and it does not mean watching while also grilling, scrolling, or managing a second child. When you hand the role to another adult, say it out loud and say when the hand-off happens; a silent assumption is the most common failure point. For groups, use a simple rotation and a visible token so the watcher is never ambiguous.",
+            "sourceIds": []
+          },
+          {
+            "text": "Move the supervision to where the child is. A toddler in a bath needs an adult within reach, not in the next room, because a young child can drown in an inch of water. Empty buckets, wading pools, and coolers the moment they are not in use.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Barriers and alarms",
+        "body": [
+          {
+            "text": "Fence the water, not the child. A pool barrier with a self-closing, self-latching gate that opens away from the pool buys the most time, and it should be tall enough and free of handholds a small child can climb. Door and gate alarms add a warning for the moment the barrier is crossed, and a pool-surface alarm adds a second warning. Test each alarm on a fixed schedule and write the date on the device, because a silent alarm is a false layer.",
+            "sourceIds": []
+          },
+          {
+            "text": "Clear the path to the water of anything a child can use as a step, and check the pool area for objects that float and hide a small body. The CPSC recalls database and Recalls.gov are worth a quick search before you buy a pool cover, a drain cover, or an inflatable that claims to make water safe.",
+            "sourceIds": [
+              "editorial-01bc305d67e1be",
+              "editorial-a06e11188b801e"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "The bath-time routine",
+        "body": [
+          {
+            "text": "Bath time is where layers are easiest to skip because the water is shallow and the adult is tired. Run the same short checklist every time: stay within arm's reach; gather everything before the child is in the water; keep the water shallow; and never leave an older sibling in charge. When the bath ends, drain it immediately, and leave the bathroom door closed.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "The next 20 minutes",
+        "body": [
+          {
+            "text": "1. Stand at the water and name every layer that is in place right now. 2. Find the one layer that is missing and fix the single most important gap. 3. Test every door, gate, and surface alarm and mark the test date. 4. Pick the one reach tool and the one phone and put them where the watcher stands. 5. Say out loud who is watching whenever the family gathers near water.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "If a child is missing near water",
+        "body": [
+          {
+            "text": "Check the water first, because seconds matter and a search of the house wastes them. If a child is found in the water, remove them, call for emergency help, and start CPR if you are trained and the child is unresponsive. Do not stop to drain a pool or to move the child to another room before calling. Reaching and throwing beat swimming in; a panicking rescuer becomes a second victim.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Choosing and testing a pool fence",
+        "body": [
+          {
+            "text": "A pool fence earns its place by being hard to climb and hard to leave open. Look for a barrier tall enough that a small child cannot reach the top, with verticals close enough that they cannot be used as a ladder and a gate that closes and latches on its own. Test the latch every week by pulling the gate closed from a few inches away; a gate that only latches when you guide it is a gate that will be found open. Remove anything beside the fence that could be used as a step, and keep the area on the water side clear so a child who does get through is still visible.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Teaching children about water, honestly",
+        "body": [
+          {
+            "text": "Swim lessons and water rules help, but they are a layer, not a substitute for supervision, and children should never be taught to feel invincible around water. Simple, repeated rules work better than a single lecture: ask an adult before going near water, never swim alone, and never try to rescue a person or a toy from the water yourself. Rehearse what to do if they cannot find a grown-up near the pool. Honest teaching keeps a child cautious rather than confident in the one place where confidence is the danger.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Sources",
+        "body": [
+          {
+            "text": "- CPSC: Pool and spa safety - HealthyChildren.org: Water safety and drowning prevention - CPSC recalls database",
+            "sourceIds": [
+              "editorial-8e784a175d8e94",
+              "editorial-2fb2c0c5728606",
+              "editorial-01bc305d67e1be"
+            ]
+          },
+          {
+            "text": "Educational disclaimer: this article is general safety information, not medical advice. Drowning risk varies with age, swimming ability, and the specific water environment. For guidance about a specific child or a home, consult your pediatrician and follow current CPSC and manufacturer instructions.",
+            "sourceIds": []
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: the layers of protection",
+      "columns": [
+        "Layer",
+        "What it does",
+        "Where it belongs",
+        "Common gap"
+      ],
+      "rows": [
+        [
+          "Constant supervision",
+          "Puts adult eyes on the water every second",
+          "Any time a child is near water",
+          "Passing the role without saying so out loud"
+        ],
+        [
+          "Barrier",
+          "Slows a child from reaching the water",
+          "Pool fence, tub-room door, gate latch",
+          "A propped gate or a chair used as a step"
+        ],
+        [
+          "Alarm",
+          "Warns that the water has been reached",
+          "Door, gate, or pool surface",
+          "A battery that was never tested"
+        ],
+        [
+          "Skills",
+          "Teaches a response that buys time",
+          "Age-appropriate swim lessons",
+          "Assuming lessons replace supervision"
+        ],
+        [
+          "Response",
+          "Turns seconds into rescue",
+          "A phone, a reach tool, CPR",
+          "No plan for who calls and who reaches"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-71317de29b9ed4",
+      "editorial-2fb2c0c5728606",
+      "editorial-01bc305d67e1be",
+      "editorial-a06e11188b801e",
+      "editorial-8e784a175d8e94"
+    ],
+    "takeaway": "Drowning is among the leading causes of injury death for young children, and it rarely looks like the splashing scene people picture. A child can slip under the surface in seconds and without a sound, which is why the reliable answer is not a single gadget but several layers that each buy time. This guide explains the layers, where each one belongs, and how to run a short home check so the protection does not depend on memory."
+  },
+  {
+    "title": "Playground Surfaces: Fall Height and Material Matter",
+    "seoTitle": "Playground Surface Safety: Fall Height and Material",
+    "slug": "playground-surfaces-fall-height-and-material",
+    "publishDate": "2026-12-24",
+    "publishAt": "2026-12-24T09:00:00-05:00",
+    "category": "Toy Safety",
+    "image": "/images/playground-surfaces-fall-height-and-material-original.svg",
+    "imageAlt": "Diagram of fall height versus playground surface types, showing loose fill depth and the safe landing zone beneath equipment.",
+    "excerpt": "A fall onto the wrong surface is a leading playground injury. Learn how fall height, material, and depth work together before you choose a surface.",
+    "keywords": [
+      "playground surface safety"
+    ],
+    "sections": [
+      {
+        "heading": "Start here",
+        "body": [
+          {
+            "text": "Most playground injuries happen on the way down, not on the way up, and the surface under the equipment is what decides how hard the landing is. A fall from height onto a hard surface can cause a serious head injury; the same fall onto a properly installed, depth-appropriate surface is far more survivable. Understanding fall height and the material under the equipment is the single most useful thing a parent or caregiver can check before play.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "At a glance: match the surface to the fall height",
+        "body": [
+          {
+            "text": "The surface must be rated for the height a child can actually reach.",
+            "sourceIds": []
+          },
+          {
+            "text": "This mirrors the guidance from the U.S. Consumer Product Safety Commission on public playground safety, which ties surface performance to the fall height of the equipment, and the American Academy of Pediatrics advice on supervision during play.",
+            "sourceIds": [
+              "editorial-71317de29b9ed4",
+              "editorial-2fb2c0c5728606"
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Why fall height is the number that matters",
+        "body": [
+          {
+            "text": "Fall height is the greatest vertical distance a child could fall from the equipment to the surface below, including from the top of a climbing structure or a swing in motion. A surface is safe only if it is rated to absorb a fall from that height. A thick rubber tile that is rated for a lower fall height is not made safe by its thickness; it is made safe by its rating. Always compare the surface rating with the equipment's fall height, not with how soft the surface feels underfoot.",
+            "sourceIds": []
+          },
+          {
+            "text": "Feel is a poor test. A surface can feel springy in cool weather and turn hard in the cold, and loose fill can look adequate while being far too shallow over concrete. When the rating is unknown, treat the surface as unmatched and check with the equipment maker or the park operator.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Check depth and displacement",
+        "body": [
+          {
+            "text": "For loose-fill surfaces, depth is everything, and depth is the first thing to disappear. Foot traffic, wind, and rain push fill away from the places children land, so the surface that was deep in spring can be thin by autumn. Check the depth under the swings, at the base of slides, and at the foot of climbers, where displacement and compaction are worst. Loose fill also migrates, so the edges of the zone matter as much as the centre.",
+            "sourceIds": []
+          },
+          {
+            "text": "For the zone around the equipment, the surface should extend far enough that a child cannot land past it. A common mistake is a thin strip of mulch under a tall structure with grass beyond, because a running child can fall outside the cushioned area.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "The next 20 minutes",
+        "body": [
+          {
+            "text": "1. Identify the highest point a child could fall from on the equipment. 2. Find the surface rating or the material depth and compare it to that height. 3. Check the depth under each landing spot, not just in the middle. 4. Look for hard edges, exposed footings, and missing tiles or fill. 5. Report any surface you cannot verify to the owner before the child plays.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Inspect and maintain over time",
+        "body": [
+          {
+            "text": "A safe surface is a maintained surface. Loose fill should be raked back into place and topped up on a schedule; rubber surfaces should be checked for lifting, cracking, and wear; and any worn area should be repaired before it becomes a landing hazard. Keep the inspection simple and repeatable so it actually happens: look, measure, and record the date. If you find a problem you cannot fix, keep children off that part of the equipment until the owner repairs it.",
+            "sourceIds": []
+          },
+          {
+            "text": "Disclaimer: this article is general safety information, not medical or engineering advice, and it does not certify any specific surface or playground. Injury risk depends on equipment, maintenance, supervision, and the individual child. Follow current CPSC and ASTM guidance and the equipment manufacturer's instructions.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Comparing surfaces for a home playset",
+        "body": [
+          {
+            "text": "A home playset rarely has the same surface options as a public park, so the choice is usually among loose fill, rubber tiles, and grass. Loose fill is the most affordable and the easiest to top up, but it needs a frame to hold depth and regular raking; rubber tiles are tidy and rated, but cost more and need a firm base; grass is the cheapest and the least protective, and it wears to bare soil exactly where children land. Whatever you choose, the surface should extend far enough around the equipment that a running child cannot land past the cushioned area, and it should be checked for depth at the foot of every climber and slide.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Recording your inspection",
+        "body": [
+          {
+            "text": "An inspection is only useful if it is repeatable and recorded. Note the date, the equipment you checked, the surface depth or condition at each landing spot, and any defect you found. A simple photo and a dated line catch the slow failures, such as fill that migrates a little each week, that a single look would miss. If you cannot fix a defect yourself, keep children off that part of the equipment and tell the owner in writing. Repeated, recorded checks are how a surface stays safe between major repairs, and they turn a vague worry into a clear maintenance list.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Keeping loose fill working",
+        "body": [
+          {
+            "text": "Loose fill is only protective while it stays loose and deep. Over time it compacts, blows away, and gets kicked out of the landing zones, so the surface that tested well in spring can be thin by autumn. Rake it back into the landing areas, top it up on a schedule, and check the depth at the foot of every climber and slide rather than in the middle of the zone. Do not compact it by packing it down, and keep it free of sharp objects, glass, and animal waste, because the surface a child lands on should be clean as well as soft. Loose fill needs a retaining edge to hold depth, so check the edge as part of the same routine.",
+            "sourceIds": []
+          }
+        ]
+      },
+      {
+        "heading": "Why a single look is not enough",
+        "body": [
+          {
+            "text": "A playground surface changes with the season, the weather, and the week's traffic, which is why one inspection is never the whole story. Rain displaces fill, frost can crack rubber, and a busy weekend moves materials around. A short, dated check the same day each week catches the slow failures that a single look would miss, and it builds a record that shows whether the surface is holding up or quietly failing. If you cannot verify a surface's rating or depth, treat it as unproven and keep children off that part of the equipment until it is checked, rather than guessing that it is fine.",
+            "sourceIds": []
+          }
+        ]
+      }
+    ],
+    "table": {
+      "caption": "At a glance: match the surface to the fall height",
+      "columns": [
+        "Surface type",
+        "How it works",
+        "Best for",
+        "Watch for"
+      ],
+      "rows": [
+        [
+          "Loose fill (wood chips, sand, pea gravel)",
+          "Spreads and compresses on impact",
+          "Most home and park play",
+          "Insufficient depth or displaced fill"
+        ],
+        [
+          "Poured-in-place rubber",
+          "Uniform, bounded, low maintenance",
+          "Public playgrounds",
+          "Cracks, wear, and surface heat"
+        ],
+        [
+          "Rubber tiles",
+          "Tiles rated to a fall height",
+          "Defined play zones",
+          "Lifted edges and missing tiles"
+        ],
+        [
+          "Grass or dirt",
+          "Little cushioning",
+          "Not under climbing gear",
+          "Bare patches and packed soil"
+        ],
+        [
+          "Concrete, asphalt, hard-packed earth",
+          "No cushioning",
+          "Never under play equipment",
+          "The most serious injury risk"
+        ]
+      ]
+    },
+    "sourceIds": [
+      "editorial-71317de29b9ed4",
+      "editorial-2fb2c0c5728606"
+    ],
+    "takeaway": "Most playground injuries happen on the way down, not on the way up, and the surface under the equipment is what decides how hard the landing is. A fall from height onto a hard surface can cause a serious head injury; the same fall onto a properly installed, depth-appropriate surface is far more survivable. Understanding fall height and the material under the equipment is the single most useful thing a parent or caregiver can check before play."
   }
 ];

@@ -1,4 +1,5 @@
 export const articleSources = [
+  {"id": "editorial-8e784a175d8e94", "title": "CPSC: Pool and spa safety", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Pool-Safely"},
   {"id": "editorial-339327d0ae1a27", "title": "CPSC trampoline safety", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Trampolines"},
   {"id": "editorial-71317de29b9ed4", "title": "CPSC", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/"},
   {"id": "editorial-d9c54b7d17dd87", "title": "CPSC button and coin battery safety", "organization": "www.cpsc.gov", "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Batteries"},
